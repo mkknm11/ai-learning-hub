@@ -378,7 +378,7 @@ PROJECT_POOL = [
     {
         'emoji': '🤖', 'title': 'MCP 服务开发 - 给 AI 接工具',
         'difficulty': 'advanced', 'diff_label': '挑战级', 'cat': 'advanced nlp',
-        'desc': '开发 Model Context Protocol (MCP) 服务，让 AI 能调用你的自定义工具（查数据库/调API/操作文件）。MCP 是 2025 年最热门的 AI 工具协议。',
+        'desc': '开发 Model Context Protocol (MCP) 服务，让 AI 能调用你的自定义工具（查数据库/调API/操作文件）。MCP 是 2026 年最热门的 AI 工具协议。',
         'tags': ['MCP', 'Tool Use', 'Python', 'API集成'],
         'duration': '1周', 'highlight': '🔥 2026最热',
         'bg': 'linear-gradient(135deg,#2a1a1e,#601020)',
